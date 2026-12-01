@@ -1,0 +1,345 @@
+{
+  "title": "Gestione delle scadenze",
+  "description": "Quadro essenziale per monitorare scadenze, preavvisi e attività assegnate agli uffici.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cruscotto",
+      "title": "Scadenze da presidiare",
+      "description": "Riepilogo delle scadenze urgenti e del carico di fine anno.",
+      "metrics": [
+        {
+          "label": "Scadute",
+          "value": "4"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "12"
+        },
+        {
+          "label": "Aperte",
+          "value": "38"
+        },
+        {
+          "label": "Completate nel mese",
+          "value": "26"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Data",
+        "Ufficio assegnato",
+        "Stato",
+        "Preavviso"
+      ],
+      "rows": [
+        [
+          "Verifica piano manutenzioni",
+          "18/12/2026",
+          "Ufficio Tecnico Lumo",
+          "Scaduta",
+          "7 giorni"
+        ],
+        [
+          "Chiusura rendiconto periodico",
+          "20/12/2026",
+          "Ragioneria Vela",
+          "In scadenza",
+          "15 giorni"
+        ],
+        [
+          "Aggiornamento registro atti",
+          "21/12/2026",
+          "Segreteria Nubi",
+          "In scadenza",
+          "7 giorni"
+        ],
+        [
+          "Controllo dotazioni",
+          "22/12/2026",
+          "Ufficio Tecnico Lumo",
+          "In corso",
+          "7 giorni"
+        ],
+        [
+          "Invio prospetto annuale",
+          "23/12/2026",
+          "Ragioneria Vela",
+          "In scadenza",
+          "15 giorni"
+        ],
+        [
+          "Revisione procedure interne",
+          "27/12/2026",
+          "Segreteria Nubi",
+          "Da fare",
+          "7 giorni"
+        ],
+        [
+          "Verifica inventario locali",
+          "29/12/2026",
+          "Ufficio Tecnico Lumo",
+          "Da fare",
+          "7 giorni"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Data",
+        "Ufficio assegnato",
+        "Stato",
+        "Preavviso"
+      ]
+    },
+    {
+      "id": "elenco-scadenze",
+      "title": "Elenco scadenze",
+      "description": "Consulta le attività per stato, ufficio assegnato, tipologia e periodo.",
+      "metrics": [
+        {
+          "label": "Risultati nel periodo",
+          "value": "38"
+        },
+        {
+          "label": "Di legge",
+          "value": "14"
+        },
+        {
+          "label": "Organizzative",
+          "value": "24"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Data",
+        "Tipo",
+        "Priorità",
+        "Ufficio assegnato",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Invio prospetto annuale",
+          "23/12/2026",
+          "Di legge",
+          "Alta",
+          "Ragioneria Vela",
+          "In scadenza"
+        ],
+        [
+          "Aggiornamento registro atti",
+          "21/12/2026",
+          "Organizzativa",
+          "Media",
+          "Segreteria Nubi",
+          "In scadenza"
+        ],
+        [
+          "Verifica piano manutenzioni",
+          "18/12/2026",
+          "Organizzativa",
+          "Alta",
+          "Ufficio Tecnico Lumo",
+          "Scaduta"
+        ],
+        [
+          "Revisione inventario annuale",
+          "30/12/2026",
+          "Organizzativa",
+          "Media",
+          "Ufficio Tecnico Lumo",
+          "Da fare"
+        ],
+        [
+          "Consegna riepilogo contabile",
+          "28/12/2026",
+          "Di legge",
+          "Alta",
+          "Ragioneria Vela",
+          "In corso"
+        ],
+        [
+          "Controllo verbali interni",
+          "02/01/2027",
+          "Organizzativa",
+          "Bassa",
+          "Segreteria Nubi",
+          "Da fare"
+        ],
+        [
+          "Verifica scadenze contrattuali",
+          "05/01/2027",
+          "Di legge",
+          "Media",
+          "Ufficio Tecnico Lumo",
+          "Da fare"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Data",
+        "Tipo",
+        "Priorità",
+        "Ufficio assegnato",
+        "Stato"
+      ]
+    },
+    {
+      "id": "calendario",
+      "title": "Calendario mensile",
+      "description": "Distribuzione delle scadenze di dicembre e dei primi giorni di gennaio.",
+      "metrics": [
+        {
+          "label": "Scadenze a dicembre",
+          "value": "38"
+        },
+        {
+          "label": "Ultima settimana",
+          "value": "16"
+        },
+        {
+          "label": "Scadenze di legge",
+          "value": "14"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Titolo",
+        "Ufficio assegnato",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "18/12/2026",
+          "Verifica piano manutenzioni",
+          "Ufficio Tecnico Lumo",
+          "Scaduta"
+        ],
+        [
+          "20/12/2026",
+          "Chiusura rendiconto periodico",
+          "Ragioneria Vela",
+          "In scadenza"
+        ],
+        [
+          "21/12/2026",
+          "Aggiornamento registro atti",
+          "Segreteria Nubi",
+          "In scadenza"
+        ],
+        [
+          "22/12/2026",
+          "Controllo dotazioni",
+          "Ufficio Tecnico Lumo",
+          "In corso"
+        ],
+        [
+          "23/12/2026",
+          "Invio prospetto annuale",
+          "Ragioneria Vela",
+          "In scadenza"
+        ],
+        [
+          "27/12/2026",
+          "Revisione procedure interne",
+          "Segreteria Nubi",
+          "Da fare"
+        ],
+        [
+          "29/12/2026",
+          "Verifica inventario locali",
+          "Ufficio Tecnico Lumo",
+          "Da fare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Titolo",
+        "Ufficio assegnato",
+        "Stato"
+      ]
+    },
+    {
+      "id": "uffici",
+      "title": "Riepilogo per ufficio",
+      "description": "Raggruppa le attività aperte e scadute per preparare solleciti coordinati.",
+      "metrics": [
+        {
+          "label": "Uffici con attività aperte",
+          "value": "3"
+        },
+        {
+          "label": "Attività aperte",
+          "value": "38"
+        },
+        {
+          "label": "Attività scadute",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Ufficio",
+        "Scadenze aperte",
+        "Scadenze scadute",
+        "Prossima scadenza",
+        "Stato prevalente"
+      ],
+      "rows": [
+        [
+          "Ufficio Tecnico Lumo",
+          "14",
+          "2",
+          "22/12/2026",
+          "In scadenza"
+        ],
+        [
+          "Ragioneria Vela",
+          "13",
+          "1",
+          "20/12/2026",
+          "In scadenza"
+        ],
+        [
+          "Segreteria Nubi",
+          "11",
+          "1",
+          "21/12/2026",
+          "In scadenza"
+        ],
+        [
+          "Ufficio Tecnico Lumo",
+          "14",
+          "2",
+          "29/12/2026",
+          "Da fare"
+        ],
+        [
+          "Ragioneria Vela",
+          "13",
+          "1",
+          "28/12/2026",
+          "In corso"
+        ],
+        [
+          "Segreteria Nubi",
+          "11",
+          "1",
+          "27/12/2026",
+          "Da fare"
+        ]
+      ],
+      "form": [
+        "Ufficio",
+        "Scadenze aperte",
+        "Scadenze scadute",
+        "Prossima scadenza",
+        "Stato prevalente"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "ardesia",
+    "fonts": "istituzionale"
+  }
+}
